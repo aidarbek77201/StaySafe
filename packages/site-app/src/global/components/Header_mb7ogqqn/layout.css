@@ -1,0 +1,230 @@
+.comp-mb7ogqqn {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: unset;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch
+}
+.comp-mdr142kt {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: 100%;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(0);
+        padding-bottom: --spx(0);
+        padding-left: --spx(0);
+        padding-right: --spx(0);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.comp-mxhueprv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 7.82%;
+    aspect-ratio: 1 / 0.32;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(20);
+    margin-bottom: --spx(20);
+    margin-left: --spx(498.890625);
+    margin-right: 0%
+}
+.comp-mxhuepth {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 1.88%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(24.3671875);
+    margin-bottom: --spx(23.65625);
+    margin-left: --spx(0);
+    margin-right: 1.8798828125%
+}
+.comp-mxhueput5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: minmax(max-content, 100%)
+    }
+}
+.comp-mxhueput15ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: minmax(max-content, 100%)
+    }
+}
+.comp-mxhueqgm {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 9.86%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(41.25);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(15.3671875);
+    margin-bottom: --spx(15.40625);
+    margin-left: --spx(0);
+    margin-right: --spx(498.906)
+}
+.comp-mlj8v94e {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-height: --spx(0);
+    visibility: visible;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+@media (--variants-mqxfr2bo1) {
+    .comp-mb7ogqqn {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible
+    }
+    .comp-mdr142kt {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: 35.08771929824561% 1fr max-content;
+            grid-template-rows: minmax(--spx(70), auto) min-content;
+            column-gap: --spx(12);
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(24);
+            padding-right: --spx(24)
+        }
+    }
+    .comp-mxhueprv {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        aspect-ratio: 1 / 0.32;
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: center;
+        justify-self: start;
+        margin-top: --spx(0);
+        margin-bottom: --spx(0);
+        margin-left: 0%;
+        margin-right: 0%
+    }
+    .comp-mxhuepth {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: max-content;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 3 / 4;
+        align-self: center;
+        justify-self: start;
+        margin-top: --spx(0);
+        margin-bottom: --spx(0);
+        margin-left: 0%;
+        margin-right: 0%
+    }
+    .comp-mxhueput5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: minmax(--spx(150), auto);
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhueput15ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: minmax(--spx(70), auto);
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhueqgm {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 36.901498538011694%;
+        height: auto;
+        min-height: --spx(41.25);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 4;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(8);
+        margin-bottom: --spx(40);
+        margin-left: 0%;
+        margin-right: 0%
+    }
+}

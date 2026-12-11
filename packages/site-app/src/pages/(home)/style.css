@@ -1,0 +1,1665 @@
+.comp-mxhuda4h {
+    @apply --button-primary;
+}
+.comp-mxhuda4h .label {
+    @apply --button-primary-label;
+}
+.comp-mxhue2cq {
+    @apply --button-primary;
+}
+.comp-mxhue2cq .label {
+    @apply --button-primary-label;
+}
+.comp-mxhue6wk {
+    @apply --button-primary;
+}
+.comp-mxhue6wk .label {
+    @apply --button-primary-label;
+}
+.comp-mxhuebr1 {
+    @apply --button-primary;
+}
+.comp-mxhuebr1 .label {
+    @apply --button-primary-label;
+}
+.comp-mw4uxhsz {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color);
+    --backgroundImage: none;
+    --blendMode: normal
+}
+.comp-mxhud6qf5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.12);
+    --borderStartEndRadius: 16px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.12);
+    --borderStartStartRadius: 16px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 16px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.12);
+    --borderTopColor: rgba(229, 240, 238, 0.12);
+    --borderEndEndRadius: 16px
+}
+.comp-mxhud6wh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-accent-1-color);
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing);
+    text-decoration-line: var(--wst-heading-3-text-decoration)
+}
+.comp-mxhud6wh {
+    --preset: horizontal
+}
+.comp-mxhud73r {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-heading-1-color);
+    font: var(--wst-heading-1-font);
+    letter-spacing: var(--wst-heading-1-letter-spacing);
+    text-decoration-line: var(--wst-heading-1-text-decoration)
+}
+.comp-mxhud73r {
+    --preset: horizontal
+}
+.comp-mxhud76a {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhud76a {
+    --preset: horizontal
+}
+.comp-mxhud791 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 8px;
+    --opacity: 1;
+    --box-shadow: none
+}
+.comp-mxhud7b0 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud7cz {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: rgba(229, 240, 238, 0.3);
+    --lineSize: 1px;
+    --lineEnd: None;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhud7cz {
+    --preset: vertical
+}
+.comp-mxhud7g0 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: rgba(229, 240, 238, 0.3);
+    --lineSize: 1px;
+    --lineEnd: None;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhud7g0 {
+    --preset: horizontal
+}
+.comp-mxhuda4h {
+    --preset: baseButton
+}
+.comp-mxhuda4h .animated-icon.animated-icon {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    display: none;
+    --size: --spx(14);
+    --fill: #000;
+    --rotation: 0deg
+}
+.comp-mxhuc17is8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhud7l8 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: rgba(229, 240, 238, 0.3);
+    --lineSize: 1px;
+    --lineEnd: Circle;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhud7l8 {
+    --preset: vertical
+}
+.comp-mxhud7o2 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: rgba(229, 240, 238, 0.3);
+    --lineSize: 1px;
+    --lineEnd: Circle;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhud7o2 {
+    --preset: vertical
+}
+.comp-mxhud7tw5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.12);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.12);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.12);
+    --borderTopColor: rgba(229, 240, 238, 0.16);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhud7wm5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.35);
+    --borderStartEndRadius: 999px;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.35);
+    --borderStartStartRadius: 999px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 999px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.35);
+    --borderTopColor: rgba(229, 240, 238, 0.35);
+    --borderEndEndRadius: 999px
+}
+.comp-mxhud7zo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: center;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhud7zo {
+    --preset: horizontal
+}
+.comp-mxhud827 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud83u {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-heading-3-color);
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing);
+    text-decoration-line: var(--wst-heading-3-text-decoration)
+}
+.comp-mxhud83u {
+    --preset: horizontal
+}
+.comp-mxhud85z {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhud85z {
+    --preset: horizontal
+}
+.comp-mxhud88j {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud8a55ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.12);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.12);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.12);
+    --borderTopColor: rgba(229, 240, 238, 0.16);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhud8co5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.35);
+    --borderStartEndRadius: 999px;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.35);
+    --borderStartStartRadius: 999px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 999px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.35);
+    --borderTopColor: rgba(229, 240, 238, 0.35);
+    --borderEndEndRadius: 999px
+}
+.comp-mxhud8fa {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: center;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhud8fa {
+    --preset: horizontal
+}
+.comp-mxhud8hv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud8jh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-heading-3-color);
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing);
+    text-decoration-line: var(--wst-heading-3-text-decoration)
+}
+.comp-mxhud8jh {
+    --preset: horizontal
+}
+.comp-mxhud8lk {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhud8lk {
+    --preset: horizontal
+}
+.comp-mxhud8np {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud8tg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: rgba(229, 240, 238, 0.3);
+    --lineSize: 1px;
+    --lineEnd: Circle;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhud8tg {
+    --preset: vertical
+}
+.comp-mxhud96v {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: rgba(229, 240, 238, 0.3);
+    --lineSize: 1px;
+    --lineEnd: Circle;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhud96v {
+    --preset: vertical
+}
+.comp-mxhud9975ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.12);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.12);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.12);
+    --borderTopColor: rgba(229, 240, 238, 0.16);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhud9bq5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.35);
+    --borderStartEndRadius: 999px;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.35);
+    --borderStartStartRadius: 999px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 999px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.35);
+    --borderTopColor: rgba(229, 240, 238, 0.35);
+    --borderEndEndRadius: 999px
+}
+.comp-mxhud9eg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: center;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhud9eg {
+    --preset: horizontal
+}
+.comp-mxhud9h4 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud9iq {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-heading-3-color);
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing);
+    text-decoration-line: var(--wst-heading-3-text-decoration)
+}
+.comp-mxhud9iq {
+    --preset: horizontal
+}
+.comp-mxhud9ks {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhud9ks {
+    --preset: horizontal
+}
+.comp-mxhud9n4 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud9p35ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.12);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.12);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.12);
+    --borderTopColor: rgba(229, 240, 238, 0.16);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhud9rp5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.35);
+    --borderStartEndRadius: 999px;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.35);
+    --borderStartStartRadius: 999px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 999px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.35);
+    --borderTopColor: rgba(229, 240, 238, 0.35);
+    --borderEndEndRadius: 999px
+}
+.comp-mxhud9uc {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: center;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhud9uc {
+    --preset: horizontal
+}
+.comp-mxhud9ws {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhud9yd {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-heading-3-color);
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing);
+    text-decoration-line: var(--wst-heading-3-text-decoration)
+}
+.comp-mxhud9yd {
+    --preset: horizontal
+}
+.comp-mxhuda0e {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhuda0e {
+    --preset: horizontal
+}
+.comp-mxhuda2q {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhudpz7 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-1-text-decoration);
+    color: var(--wst-heading-1-color);
+    text-align: center;
+    font: var(--wst-heading-1-font);
+    letter-spacing: var(--wst-heading-1-letter-spacing)
+}
+.comp-mxhudpz7 {
+    --preset: horizontal
+}
+.comp-mxhudrri {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    border-bottom-style: var(--wst-button-secondary-border-bottom-style);
+    column-gap: var(--wst-button-secondary-column-gap);
+    padding-inline-end: --spx(20);
+    border-bottom-width: var(--wst-button-secondary-border-bottom-width);
+    border-bottom-color: transparent;
+    border-start-end-radius: --spx(4);
+    box-shadow: none;
+    background: var(--wst-accent-1-color);
+    padding-inline-start: --spx(20);
+    border-inline-end-width: var(--wst-button-secondary-border-right-width);
+    border-top-width: var(--wst-button-secondary-border-top-width);
+    row-gap: var(--wst-button-secondary-row-gap);
+    border-inline-start-color: transparent;
+    padding-top: --spx(8);
+    border-start-start-radius: --spx(4);
+    border-inline-start-width: var(--wst-button-secondary-border-left-width);
+    border-top-style: var(--wst-button-secondary-border-top-style);
+    padding-bottom: --spx(8);
+    border-end-start-radius: --spx(4);
+    border-inline-start-style: var(--wst-button-secondary-border-left-style);
+    border-inline-end-style: var(--wst-button-secondary-border-right-style);
+    border-inline-end-color: transparent;
+    border-top-color: transparent;
+    border-end-end-radius: --spx(4);
+    --content-horizontal-alignment: center
+}
+.comp-mxhudrri {
+    --preset: baseButton
+}
+.comp-mxhudrri .animated-icon.animated-icon {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    display: none;
+    --size: --spx(14);
+    --fill: #000;
+    --rotation: 0deg
+}
+.comp-mxhudrri .label {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-button-secondary-text-decoration);
+    background-color: var(--wst-button-secondary-text-highlight);
+    text-transform: var(--wst-button-secondary-text-transform);
+    color: var(--wst-base-1-color);
+    text-align: center;
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-button-secondary-letter-spacing);
+    --text-shadow: var(--wst-button-secondary-text-shadow)
+}
+.comp-mxhuc189s8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-shade-1-color)
+}
+.comp-mxhudq3g5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: var(--wst-shade-2-color);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: var(--wst-shade-2-color);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: var(--wst-shade-2-color);
+    --borderTopColor: var(--wst-shade-2-color);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhudqfl {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 8px
+}
+.comp-mxhudqh5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhudq8p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: left;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhudq8p {
+    --preset: horizontal
+}
+.comp-mxhudqaq {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: var(--wst-shade-2-color);
+    --lineSize: 1px;
+    --lineEnd: None;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhudqaq {
+    --preset: horizontal
+}
+.comp-mxhudqdl {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhudqdl {
+    --preset: horizontal
+}
+.comp-mxhudqik5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: var(--wst-shade-2-color);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: var(--wst-shade-2-color);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: var(--wst-shade-2-color);
+    --borderTopColor: var(--wst-shade-2-color);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhudqul {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 8px
+}
+.comp-mxhudqw9 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhudqnh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: left;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhudqnh {
+    --preset: horizontal
+}
+.comp-mxhudqpn {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: var(--wst-shade-2-color);
+    --lineSize: 1px;
+    --lineEnd: None;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhudqpn {
+    --preset: horizontal
+}
+.comp-mxhudqsh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhudqsh {
+    --preset: horizontal
+}
+.comp-mxhudqxx5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: var(--wst-shade-2-color);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: var(--wst-shade-2-color);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: var(--wst-shade-2-color);
+    --borderTopColor: var(--wst-shade-2-color);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhudr9w {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 8px
+}
+.comp-mxhudrbb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhudr30 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: left;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhudr30 {
+    --preset: horizontal
+}
+.comp-mxhudr54 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: var(--wst-shade-2-color);
+    --lineSize: 1px;
+    --lineEnd: None;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhudr54 {
+    --preset: horizontal
+}
+.comp-mxhudr81 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhudr81 {
+    --preset: horizontal
+}
+.comp-mxhudrcn5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 1px;
+    --borderBottomColor: var(--wst-shade-2-color);
+    --borderStartEndRadius: 12px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: var(--wst-shade-2-color);
+    --borderStartStartRadius: 12px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 12px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: var(--wst-shade-2-color);
+    --borderTopColor: var(--wst-shade-2-color);
+    --borderEndEndRadius: 12px
+}
+.comp-mxhudrow {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 8px
+}
+.comp-mxhudrq8 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhudrhm {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-5-text-decoration);
+    color: var(--wst-heading-5-color);
+    text-align: left;
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing)
+}
+.comp-mxhudrhm {
+    --preset: horizontal
+}
+.comp-mxhudrju {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: var(--wst-shade-2-color);
+    --lineSize: 1px;
+    --lineEnd: None;
+    --lineStart: None;
+    --type: Solid
+}
+.comp-mxhudrju {
+    --preset: horizontal
+}
+.comp-mxhudrmv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhudrmv {
+    --preset: horizontal
+}
+.comp-mxhuc18vs8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhue21f {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-3-text-decoration);
+    color: var(--wst-accent-1-color);
+    text-align: center;
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing)
+}
+.comp-mxhue21f {
+    --preset: horizontal
+}
+.comp-mxhue239 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-1-text-decoration);
+    color: var(--wst-heading-1-color);
+    text-align: center;
+    font: var(--wst-heading-1-font);
+    letter-spacing: var(--wst-heading-1-letter-spacing)
+}
+.comp-mxhue239 {
+    --preset: horizontal
+}
+.comp-mxhue27c {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhue27c {
+    --preset: horizontal
+}
+.comp-mxhue29c {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhue29c {
+    --preset: horizontal
+}
+.comp-mxhue2bh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 16px
+}
+.comp-mxhue2cq {
+    --preset: baseButton
+}
+.comp-mxhue2cq .animated-icon.animated-icon {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    display: none;
+    --size: --spx(14);
+    --fill: #000;
+    --rotation: 0deg
+}
+.comp-mxhue6fz5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --backdropFilter: blur(20px);
+    --borderBottomWidth: 1px;
+    --borderBottomColor: rgba(229, 240, 238, 0.15);
+    --borderStartEndRadius: 16px;
+    --boxShadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    --borderInlineEndWidth: 1px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: rgba(229, 240, 238, 0.15);
+    --borderStartStartRadius: 16px;
+    --borderInlineStartWidth: 1px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 16px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: rgba(229, 240, 238, 0.15);
+    --borderTopColor: rgba(229, 240, 238, 0.15);
+    --borderEndEndRadius: 16px
+}
+.comp-mxhue6ms {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-1-text-decoration);
+    color: var(--wst-paragraph-1-color);
+    text-align: left;
+    font: var(--wst-paragraph-1-font);
+    letter-spacing: var(--wst-paragraph-1-letter-spacing)
+}
+.comp-mxhue6ms {
+    --preset: horizontal
+}
+.comp-mxhue6va {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 12px
+}
+.comp-mxhue6wk {
+    --preset: baseButton
+}
+.comp-mxhue6wk .animated-icon.animated-icon {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    display: none;
+    --size: --spx(14);
+    --fill: #000;
+    --rotation: 0deg
+}
+.comp-mxhue6zk {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: #0B1618;
+    --backgroundColorOpacity: 0.8
+}
+.comp-mxhue6kw {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-1-text-decoration);
+    color: var(--wst-heading-1-color);
+    text-align: left;
+    font: var(--wst-heading-1-font);
+    letter-spacing: var(--wst-heading-1-letter-spacing)
+}
+.comp-mxhue6kw {
+    --preset: horizontal
+}
+.comp-mxhue6r5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhue6r5 {
+    --preset: horizontal
+}
+.comp-mxhue6t7 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-paragraph-2-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhue6t7 {
+    --preset: horizontal
+}
+.comp-mxhuc19as8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhuc19ts8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color)
+}
+.comp-mxhuebfv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-3-text-decoration);
+    color: var(--wst-accent-1-color);
+    text-align: center;
+    font: var(--wst-heading-3-font);
+    letter-spacing: var(--wst-heading-3-letter-spacing)
+}
+.comp-mxhuebfv {
+    --preset: horizontal
+}
+.comp-mxhuebhp {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-heading-1-text-decoration);
+    color: var(--wst-heading-1-color);
+    text-align: center;
+    font: var(--wst-heading-1-font);
+    letter-spacing: var(--wst-heading-1-letter-spacing);
+    font-size: --spx(48)
+}
+.comp-mxhuebhp {
+    --preset: horizontal
+}
+.comp-mxhueblo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-shade-3-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhueblo {
+    --preset: horizontal
+}
+.comp-mxhuebno {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    text-decoration-line: var(--wst-paragraph-2-text-decoration);
+    color: var(--wst-shade-3-color);
+    text-align: left;
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing)
+}
+.comp-mxhuebno {
+    --preset: horizontal
+}
+.comp-mxhuebpu {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --border-radius: 16px
+}
+.comp-mxhuebr1 {
+    --preset: baseButton
+}
+.comp-mxhuebr1 .animated-icon.animated-icon {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    display: none;
+    --size: --spx(14);
+    --fill: #000;
+    --rotation: 0deg
+}
+.comp-mw4uxht41 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color);
+    --backgroundImage: none
+}
+@media (--variants-mqxfr2bo1) {
+    .comp-mxhuck2t .stay-safe-antifraud-app-cta {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        font-size: --spx(16)
+    }
+    .comp-mxhud6qf5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 16px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 16px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 16px;
+        --borderEndEndRadius: 16px
+    }
+    .comp-mxhud6wh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud6wh {
+        --preset: horizontal
+    }
+    .comp-mxhud73r {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud73r {
+        --preset: horizontal
+    }
+    .comp-mxhud76a {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud76a {
+        --preset: horizontal
+    }
+    .comp-mxhud791 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 8px
+    }
+    .comp-mxhud7cz {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhud7cz {
+        --preset: horizontal
+    }
+    .comp-mxhud7g0 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhud7g0 {
+        --preset: horizontal
+    }
+    .comp-mxhuda4h .animated-icon.animated-icon {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --size: --spx(14)
+    }
+    .comp-mxhud7l8 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhud7l8 {
+        --preset: horizontal
+    }
+    .comp-mxhud7o2 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhud7o2 {
+        --preset: horizontal
+    }
+    .comp-mxhud7tw5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhud7wm5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 999px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 999px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 999px;
+        --borderEndEndRadius: 999px
+    }
+    .comp-mxhud7zo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhud7zo {
+        --preset: horizontal
+    }
+    .comp-mxhud83u {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud83u {
+        --preset: horizontal
+    }
+    .comp-mxhud85z {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud85z {
+        --preset: horizontal
+    }
+    .comp-mxhud8a55ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhud8co5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 999px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 999px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 999px;
+        --borderEndEndRadius: 999px
+    }
+    .comp-mxhud8fa {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhud8fa {
+        --preset: horizontal
+    }
+    .comp-mxhud8jh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud8jh {
+        --preset: horizontal
+    }
+    .comp-mxhud8lk {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud8lk {
+        --preset: horizontal
+    }
+    .comp-mxhud8tg {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhud8tg {
+        --preset: horizontal
+    }
+    .comp-mxhud96v {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhud96v {
+        --preset: horizontal
+    }
+    .comp-mxhud9975ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhud9bq5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 999px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 999px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 999px;
+        --borderEndEndRadius: 999px
+    }
+    .comp-mxhud9eg {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhud9eg {
+        --preset: horizontal
+    }
+    .comp-mxhud9iq {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud9iq {
+        --preset: horizontal
+    }
+    .comp-mxhud9ks {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud9ks {
+        --preset: horizontal
+    }
+    .comp-mxhud9p35ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhud9rp5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 999px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 999px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 999px;
+        --borderEndEndRadius: 999px
+    }
+    .comp-mxhud9uc {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhud9uc {
+        --preset: horizontal
+    }
+    .comp-mxhud9yd {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhud9yd {
+        --preset: horizontal
+    }
+    .comp-mxhuda0e {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuda0e {
+        --preset: horizontal
+    }
+    .comp-mxhudpz7 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhudpz7 {
+        --preset: horizontal
+    }
+    .comp-mxhudrri {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        padding-inline-end: --spx(20);
+        border-start-end-radius: --spx(4);
+        padding-inline-start: --spx(20);
+        padding-top: --spx(8);
+        border-start-start-radius: --spx(4);
+        padding-bottom: --spx(8);
+        border-end-start-radius: --spx(4);
+        border-end-end-radius: --spx(4)
+    }
+    .comp-mxhudrri .animated-icon.animated-icon {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --size: --spx(14)
+    }
+    .comp-mxhudq3g5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhudqfl {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 8px
+    }
+    .comp-mxhudq8p {
+        --preset: horizontal
+    }
+    .comp-mxhudqaq {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhudqaq {
+        --preset: horizontal
+    }
+    .comp-mxhudqdl {
+        --preset: horizontal
+    }
+    .comp-mxhudqik5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhudqul {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 8px
+    }
+    .comp-mxhudqnh {
+        --preset: horizontal
+    }
+    .comp-mxhudqpn {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhudqpn {
+        --preset: horizontal
+    }
+    .comp-mxhudqsh {
+        --preset: horizontal
+    }
+    .comp-mxhudqxx5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhudr9w {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 8px
+    }
+    .comp-mxhudr30 {
+        --preset: horizontal
+    }
+    .comp-mxhudr54 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhudr54 {
+        --preset: horizontal
+    }
+    .comp-mxhudr81 {
+        --preset: horizontal
+    }
+    .comp-mxhudrcn5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 12px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 12px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 12px;
+        --borderEndEndRadius: 12px
+    }
+    .comp-mxhudrow {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 8px
+    }
+    .comp-mxhudrhm {
+        --preset: horizontal
+    }
+    .comp-mxhudrju {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhudrju {
+        --preset: horizontal
+    }
+    .comp-mxhudrmv {
+        --preset: horizontal
+    }
+    .comp-mxhue21f {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhue21f {
+        --preset: horizontal
+    }
+    .comp-mxhue239 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhue239 {
+        --preset: horizontal
+    }
+    .comp-mxhue27c {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhue27c {
+        --preset: horizontal
+    }
+    .comp-mxhue29c {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhue29c {
+        --preset: horizontal
+    }
+    .comp-mxhue2bh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 16px
+    }
+    .comp-mxhue2cq .animated-icon.animated-icon {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --size: --spx(14)
+    }
+    .comp-mxhue6fz5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 1px;
+        --borderStartEndRadius: 16px;
+        --borderInlineEndWidth: 1px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 16px;
+        --borderInlineStartWidth: 1px;
+        --borderEndStartRadius: 16px;
+        --borderEndEndRadius: 16px
+    }
+    .comp-mxhue6ms {
+        --preset: horizontal
+    }
+    .comp-mxhue6va {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 12px
+    }
+    .comp-mxhue6wk .animated-icon.animated-icon {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --size: --spx(14)
+    }
+    .comp-mxhue6kw {
+        --preset: horizontal
+    }
+    .comp-mxhue6r5 {
+        --preset: horizontal
+    }
+    .comp-mxhue6t7 {
+        --preset: horizontal
+    }
+    .comp-mxhuebfv {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhuebfv {
+        --preset: horizontal
+    }
+    .comp-mxhuebhp {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        font-size: --spx(28);
+        text-align: center
+    }
+    .comp-mxhuebhp {
+        --preset: horizontal
+    }
+    .comp-mxhueblo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhueblo {
+        --preset: horizontal
+    }
+    .comp-mxhuebno {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: center
+    }
+    .comp-mxhuebno {
+        --preset: horizontal
+    }
+    .comp-mxhuebpu {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --border-radius: 16px
+    }
+    .comp-mxhuebr1 .animated-icon.animated-icon {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --size: --spx(14)
+    }
+}

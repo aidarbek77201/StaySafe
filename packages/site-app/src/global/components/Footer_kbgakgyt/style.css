@@ -1,0 +1,268 @@
+.comp-mdr13kdg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --borderBottomStyle: solid;
+    --borderBottomWidth: 0px;
+    --borderBottomColor: transparent;
+    --borderStartEndRadius: 0px;
+    --boxShadow: none;
+    --borderInlineEndWidth: 0px;
+    --borderTopWidth: 1px;
+    --borderInlineStartColor: transparent;
+    --borderStartStartRadius: 0px;
+    --borderInlineStartWidth: 0px;
+    --borderTopStyle: solid;
+    --borderEndStartRadius: 0px;
+    --borderInlineStartStyle: solid;
+    --borderInlineEndStyle: solid;
+    --borderInlineEndColor: transparent;
+    --borderTopColor: var(--wst-shade-1-color);
+    --borderEndEndRadius: 0px
+}
+.comp-mdr17w8k {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --backgroundColor: var(--wst-base-1-color);
+    --backgroundImage: none
+}
+.comp-mxhuew12 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-accent-1-color);
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-3-text-decoration)
+}
+.comp-mxhuew12 {
+    --preset: horizontal
+}
+.comp-mxhuew48 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-heading-5-color);
+    font: var(--wst-heading-5-font);
+    letter-spacing: var(--wst-heading-5-letter-spacing);
+    text-decoration-line: var(--wst-heading-5-text-decoration)
+}
+.comp-mxhuew48 {
+    --preset: horizontal
+}
+.comp-mxhuew77 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhuew77 {
+    --preset: horizontal
+}
+.comp-mxhuewe3 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-accent-1-color);
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-3-text-decoration)
+}
+.comp-mxhuewe3 {
+    --preset: horizontal
+}
+.comp-mxhuewgs {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhuewgs {
+    --preset: horizontal
+}
+.comp-mxhuewng {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-accent-1-color);
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-3-text-decoration)
+}
+.comp-mxhuewng {
+    --preset: horizontal
+}
+.comp-mxhuewqf {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-base-2-color);
+    font: var(--wst-paragraph-2-font);
+    letter-spacing: var(--wst-paragraph-2-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-2-text-decoration)
+}
+.comp-mxhuewqf {
+    --preset: horizontal
+}
+.comp-mxhuewta {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-3-text-decoration)
+}
+.comp-mxhuewta {
+    --preset: horizontal
+}
+.comp-mxhueww2 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    --lineColor: var(--wst-shade-1-color);
+    --lineSize: 1px;
+    --type: Solid
+}
+.comp-mxhueww2 {
+    --preset: horizontal
+}
+.comp-mxhuex2x {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-3-text-decoration)
+}
+.comp-mxhuex2x {
+    --preset: horizontal
+}
+.comp-mxhuex93 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-accent-4-color);
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-3-text-decoration)
+}
+.comp-mxhuex93 {
+    --preset: horizontal
+}
+.comp-mxhuexbx {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    color: var(--wst-shade-3-color);
+    font: var(--wst-paragraph-3-font);
+    letter-spacing: var(--wst-paragraph-3-letter-spacing);
+    text-decoration-line: var(--wst-paragraph-3-text-decoration)
+}
+.comp-mxhuexbx {
+    --preset: horizontal
+}
+@media (--variants-mqxfr2bo1) {
+    .comp-mdr13kdg {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --borderBottomWidth: 0px;
+        --borderStartEndRadius: 0px;
+        --borderInlineEndWidth: 0px;
+        --borderTopWidth: 1px;
+        --borderStartStartRadius: 0px;
+        --borderInlineStartWidth: 0px;
+        --borderEndStartRadius: 0px;
+        --borderEndEndRadius: 0px
+    }
+    .comp-mxhuew12 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuew12 {
+        --preset: horizontal
+    }
+    .comp-mxhuew48 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuew48 {
+        --preset: horizontal
+    }
+    .comp-mxhuew77 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuew77 {
+        --preset: horizontal
+    }
+    .comp-mxhuewe3 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuewe3 {
+        --preset: horizontal
+    }
+    .comp-mxhuewgs {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuewgs {
+        --preset: horizontal
+    }
+    .comp-mxhuewng {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuewng {
+        --preset: horizontal
+    }
+    .comp-mxhuewqf {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuewqf {
+        --preset: horizontal
+    }
+    .comp-mxhuewta {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuewta {
+        --preset: horizontal
+    }
+    .comp-mxhueww2 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        --lineSize: 1px
+    }
+    .comp-mxhueww2 {
+        --preset: horizontal
+    }
+    .comp-mxhuex2x {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuex2x {
+        --preset: horizontal
+    }
+    .comp-mxhuex93 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuex93 {
+        --preset: horizontal
+    }
+    .comp-mxhuexbx {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        text-align: start
+    }
+    .comp-mxhuexbx {
+        --preset: horizontal
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "export": {},
+    "components": {
+        "comp-mb7ogqrp": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mf9tq7ji",
+                "name": "Masters"
+            }
+        },
+        "comp-kbgakxmn": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mf9tpzk2",
+                "name": "Masters"
+            }
+        },
+        "comp-mw4uxhsv": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mv6f7jy7",
+                "name": "Section"
+            }
+        },
+        "comp-mxhubztsktlo": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mxhuc177s8pb",
+                "name": "Verification Logic & Methodology"
+            }
+        },
+        "comp-mxhubzts1ktlo": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mxhuc183s8pb",
+                "name": "Trust Statuses & Risk Criteria"
+            }
+        },
+        "comp-mxhubzts2ktlo": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mxhuc18hs8pb",
+                "name": "User Testimonials & Stories"
+            }
+        },
+        "comp-mxhubzts3ktlo": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mxhuc194s8pb",
+                "name": "Transparent Sources & FAQ"
+            }
+        },
+        "comp-mxhubzts4ktlo": {
+            "anchors": {
+                "type": "AnchorInfo",
+                "id": "anchors-mxhuc19js8pb",
+                "name": "Emergency Safety Action Guide"
+            }
+        }
+    }
+}

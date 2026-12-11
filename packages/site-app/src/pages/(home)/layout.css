@@ -1,0 +1,3669 @@
+.c1dmp {
+    --spx-ref-width: 1265;
+    --spx-resolver-type: scale;
+    height: auto;
+    display: grid;
+    grid-template-columns: minmax(0px, 1fr);
+    grid-template-rows: auto auto auto auto auto auto auto auto;
+    overflow-x: clip;
+    overflow-y: clip;
+    --spx-stopper-max: var(--scaling_stopper_max, 9999px)
+}
+.comp-mb7ogqrp {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    position: relative;
+    top: 0px;
+    bottom: auto;
+    z-index: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    padding-top: --spx(0);
+    padding-bottom: --spx(0);
+    padding-left: --spx(0);
+    padding-right: --spx(0)
+}
+.comp-mw4uxhsv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    min-width: 0px;
+    min-height: 100vh;
+    max-width: 99999px;
+    max-height: unset;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mw4uxhsv1 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    min-height: 0px;
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(64);
+        padding-bottom: --spx(64);
+        padding-left: --spx(56);
+        padding-right: --spx(56);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.comp-mxhuck2t {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 98.64%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(1.078125);
+    margin-bottom: --spx(1.09375);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mw4uxhsz {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhubztsktlo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: unset;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    margin-right: 0%
+}
+.comp-mxhuc17fs8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: 100%;
+    min-height: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content min-content min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(120);
+        padding-bottom: --spx(128);
+        padding-left: --spx(56);
+        padding-right: --spx(56);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.comp-mxhud6q7 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 34.25%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhud6qf5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(28);
+        padding-bottom: --spx(28);
+        padding-left: --spx(28);
+        padding-right: --spx(28)
+    }
+}
+.comp-mxhud6wh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 3.71%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud73r {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(24);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud76a {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud791 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    aspect-ratio: 1 / 0.7692132994186046;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud7b0 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud7cz {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 0.09%;
+    height: --spx(40);
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhud7g0 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 35.62%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhuda4h {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 11.03%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(28);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 8 / 9;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhuc17is8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud7l8 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 0.26%;
+    height: --spx(32);
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(374.5);
+    margin-right: 0%
+}
+.comp-mxhud7o2 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 0.26%;
+    height: --spx(32);
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(374.5)
+}
+.comp-mxhud7tr {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 30.83%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 5 / 6;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(196);
+    margin-right: 0%
+}
+.comp-mxhud7tw5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(28);
+        padding-bottom: --spx(28);
+        padding-left: --spx(28);
+        padding-right: --spx(28)
+    }
+}
+.comp-mxhud7wh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 11.85%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud7wm5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(0);
+        padding-bottom: --spx(0);
+        padding-left: --spx(0);
+        padding-right: --spx(0)
+    }
+}
+.comp-mxhud7zo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 18.8%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(7.59375);
+    margin-bottom: --spx(7.609375);
+    margin-left: --spx(0);
+    margin-right: --spx(0.015625)
+}
+.comp-mxhud827 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud83u {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(115.0625);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud85z {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud88j {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud8a0 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 30.83%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 5 / 6;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(196)
+}
+.comp-mxhud8a55ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(28);
+        padding-bottom: --spx(28);
+        padding-left: --spx(28);
+        padding-right: --spx(28)
+    }
+}
+.comp-mxhud8ck {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 11.85%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud8co5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(0);
+        padding-bottom: --spx(0);
+        padding-left: --spx(0);
+        padding-right: --spx(0)
+    }
+}
+.comp-mxhud8fa {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 26.13%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(7.59375);
+    margin-bottom: --spx(7.609375);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhud8hv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud8jh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(115.0625);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud8lk {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud8np {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud8tg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 0.26%;
+    height: --spx(48);
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 6 / 7;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(374.5);
+    margin-right: 0%
+}
+.comp-mxhud96v {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 0.26%;
+    height: --spx(48);
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 6 / 7;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(374.5)
+}
+.comp-mxhud993 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 30.83%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 7 / 8;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(196);
+    margin-right: 0%
+}
+.comp-mxhud9975ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(28);
+        padding-bottom: --spx(28);
+        padding-left: --spx(28);
+        padding-right: --spx(28)
+    }
+}
+.comp-mxhud9bl {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 11.85%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud9bq5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(0);
+        padding-bottom: --spx(0);
+        padding-left: --spx(0);
+        padding-right: --spx(0)
+    }
+}
+.comp-mxhud9eg {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 25.44%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(7.59375);
+    margin-bottom: --spx(7.609375);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhud9h4 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud9iq {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(115.0625);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud9ks {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud9n4 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud9oy {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 30.83%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 7 / 8;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: --spx(196)
+}
+.comp-mxhud9p35ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(28);
+        padding-bottom: --spx(28);
+        padding-left: --spx(28);
+        padding-right: --spx(28)
+    }
+}
+.comp-mxhud9rk {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 11.85%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhud9rp5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(0);
+        padding-bottom: --spx(0);
+        padding-left: --spx(0);
+        padding-right: --spx(0)
+    }
+}
+.comp-mxhud9uc {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 26.78%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(7.59375);
+    margin-bottom: --spx(7.609375);
+    margin-left: --spx(0);
+    margin-right: --spx(0.015625)
+}
+.comp-mxhud9ws {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhud9yd {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(115.0625);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhuda0e {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhuda2q {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhubzts1ktlo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: unset;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    margin-right: 0%
+}
+.comp-mxhuc187s8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: 100%;
+    min-height: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(216);
+        padding-bottom: --spx(128);
+        padding-left: --spx(52);
+        padding-right: --spx(52);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.comp-mxhudpz7 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 29.22%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(48);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhudrri {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 9.09%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(37.1875);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhuc189s8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhudq3c {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 23.73%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(48);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudq3g5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(20);
+        padding-bottom: --spx(20);
+        padding-left: --spx(20);
+        padding-right: --spx(20)
+    }
+}
+.comp-mxhudqfl {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqh5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhudq8p {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqaq {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqdl {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(29.453125);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqig {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 23.73%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(48);
+    margin-left: --spx(299);
+    margin-right: 0%
+}
+.comp-mxhudqik5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(20);
+        padding-bottom: --spx(20);
+        padding-left: --spx(20);
+        padding-right: --spx(20)
+    }
+}
+.comp-mxhudqul {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqw9 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhudqnh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqpn {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqsh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(29.453125);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudqxt {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 23.73%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(48);
+    margin-left: --spx(0);
+    margin-right: --spx(299)
+}
+.comp-mxhudqxx5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(20);
+        padding-bottom: --spx(20);
+        padding-left: --spx(20);
+        padding-right: --spx(20)
+    }
+}
+.comp-mxhudr9w {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudrbb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhudr30 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudr54 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudr81 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(29.453125);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudrcj {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 23.73%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(48);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhudrcn5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(20);
+        padding-bottom: --spx(20);
+        padding-left: --spx(20);
+        padding-right: --spx(20)
+    }
+}
+.comp-mxhudrow {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudrq8 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhudrhm {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudrju {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(12);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhudrmv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(29.453125);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhubzts2ktlo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: unset;
+    visibility: visible;
+    grid-row: 5 / 6;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    margin-right: 0%
+}
+.comp-mxhuc18ss8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: 100%;
+    min-height: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(56);
+        padding-bottom: --spx(112);
+        padding-left: --spx(56);
+        padding-right: --spx(56);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.comp-mxhuc18vs8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhue21f {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 1.1%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhue239 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 47.95%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(56);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhue27c {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 31.25%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(179);
+    margin-right: 0%
+}
+.comp-mxhue29c {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 31.25%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(0);
+    margin-right: --spx(179)
+}
+.comp-mxhue2bh {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 69.35%;
+    aspect-ratio: 1 / 0.5882330246913581;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhue2cq {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 11.23%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(41.25);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 5 / 6;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhubzts3ktlo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: 1260px;
+    max-width: 99999px;
+    max-height: unset;
+    visibility: visible;
+    grid-row: 6 / 7;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    margin-right: 0%
+}
+.comp-mxhuc197s8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: 100%;
+    min-height: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(100);
+        padding-bottom: --spx(100);
+        padding-left: --spx(56);
+        padding-right: --spx(56);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.comp-mxhue6fu {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 69.35%;
+    height: auto;
+    min-width: unset;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(26.515625);
+    margin-bottom: --spx(26.515625);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhue6fz5ma5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    min-width: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(40);
+        padding-bottom: --spx(40);
+        padding-left: --spx(40);
+        padding-right: --spx(40)
+    }
+}
+.comp-mxhue6ms {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 82.2%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(80);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhue6va {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    aspect-ratio: 1 / 0.5988013698630137;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(24);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhue6wk {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 18.55%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(28);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 5 / 6;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhue6zk {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhue6kw {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhue6r5 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 47.27%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(24);
+    margin-left: --spx(0);
+    margin-right: 0%
+}
+.comp-mxhue6t7 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 47.27%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(47.25);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhuc19as8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhubzts4ktlo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: unset;
+    max-width: 99999px;
+    max-height: unset;
+    visibility: visible;
+    grid-row: 7 / 8;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    margin-top: 0%;
+    margin-bottom: 0%;
+    margin-left: 0%;
+    margin-right: 0%
+}
+.comp-mxhuc19ns8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 100%;
+    height: 100%;
+    min-height: --spx(0);
+    @origami-target internal-container-content-wrapper {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0px, 1fr);
+        grid-template-rows: min-content min-content min-content min-content 1fr;
+        row-gap: --spx(0);
+        column-gap: --spx(0);
+        grid-auto-flow: row;
+        grid-auto-rows: min-content;
+        grid-auto-columns: 1fr;
+        padding-top: --spx(56);
+        padding-bottom: --spx(112);
+        padding-left: --spx(56);
+        padding-right: --spx(56);
+        --content-max-width: var(--contentMaxWidth, 99999999999px)
+    }
+}
+.comp-mxhuc19ts8pb {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+.comp-mxhuebfv {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 1.1%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 1 / 2;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(32);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhuebhp {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 47.95%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(56);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhueblo {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 31.25%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: start;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(179);
+    margin-right: 0%
+}
+.comp-mxhuebno {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 31.25%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 3 / 4;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: end;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(0);
+    margin-right: --spx(179)
+}
+.comp-mxhuebpu {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 69.35%;
+    aspect-ratio: 1 / 0.5882330246913581;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 4 / 5;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(40);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-mxhuebr1 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: 12.33%;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(41.25);
+    max-width: 99999px;
+    max-height: 99999px;
+    visibility: visible;
+    grid-row: 5 / 6;
+    grid-column: 1 / 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: --spx(0);
+    margin-bottom: --spx(0);
+    margin-left: --spx(0);
+    margin-right: --spx(0)
+}
+.comp-kbgakxmn {
+    --spx-ref-width: 1265;
+    --spx-resolver-type: scale;
+    height: auto;
+    min-width: 0px;
+    min-height: --spx(0);
+    max-width: 99999px;
+    max-height: 99999px;
+    grid-row: 8 / 9;
+    grid-column: 1 / 2;
+    align-self: stretch;
+    justify-self: stretch;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    padding-top: --spx(0);
+    padding-bottom: --spx(0);
+    padding-left: --spx(0);
+    padding-right: --spx(0)
+}
+.comp-mw4uxht41 {
+    --spx-ref-width: 1280;
+    --spx-resolver-type: scale;
+    width: auto;
+    height: auto;
+    align-self: stretch;
+    justify-self: stretch;
+    grid-row: 1 / -1;
+    grid-column: 1 / -1
+}
+@media (--variants-mqxfr2bo1) {
+    .comp-mw4uxhsv {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible
+    }
+    .comp-mw4uxhsv1 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhuck2t {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(40);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhubztsktlo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible
+    }
+    .comp-mxhuc17fs8pb {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud6q7 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhud6qf5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud6wh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud73r {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud76a {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud791 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        aspect-ratio: 1 / 0.76921768707483;
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud7cz {
+        visibility: hidden
+    }
+    .comp-mxhud7g0 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhuda4h {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 36.201025641025645%;
+        height: auto;
+        min-height: --spx(42.796875);
+        visibility: visible;
+        grid-row: 7 / 8;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(32);
+        margin-bottom: --spx(40);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhud7l8 {
+        visibility: hidden
+    }
+    .comp-mxhud7o2 {
+        visibility: hidden
+    }
+    .comp-mxhud7tr {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhud7tw5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud7wh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 13.673375438596489%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud7wm5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud7zo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: -2.6453766469450897%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(24);
+        margin-left: 51.32268832347254%;
+        margin-right: 51.32268832347254%
+    }
+    .comp-mxhud83u {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud85z {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud8a0 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhud8a55ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud8ck {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 13.673375438596489%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud8co5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud8fa {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: -2.6453766469450897%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(24);
+        margin-left: 51.32268832347254%;
+        margin-right: 51.32268832347254%
+    }
+    .comp-mxhud8jh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud8lk {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud8tg {
+        visibility: hidden
+    }
+    .comp-mxhud96v {
+        visibility: hidden
+    }
+    .comp-mxhud993 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 5 / 6;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhud9975ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud9bl {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 13.673375438596489%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud9bq5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud9eg {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: -2.6453766469450897%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(24);
+        margin-left: 51.32268832347254%;
+        margin-right: 51.32268832347254%
+    }
+    .comp-mxhud9iq {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud9ks {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud9oy {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 6 / 7;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhud9p35ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud9rk {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 13.673375438596489%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhud9rp5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhud9uc {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: -2.6453766469450897%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(24);
+        margin-left: 51.32268832347254%;
+        margin-right: 51.32268832347254%
+    }
+    .comp-mxhud9yd {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhuda0e {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhubzts1ktlo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible
+    }
+    .comp-mxhuc187s8pb {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhudpz7 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhudrri {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 29.83384615384615%;
+        height: auto;
+        min-height: --spx(42.796875);
+        visibility: visible;
+        grid-row: 6 / 7;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(32);
+        margin-bottom: --spx(40);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhudq3c {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhudq3g5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhudqfl {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        aspect-ratio: 1 / 1;
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudq8p {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudqaq {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudqdl {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudqig {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhudqik5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhudqul {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        aspect-ratio: 1 / 1;
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudqnh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudqpn {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudqsh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudqxt {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhudqxx5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhudr9w {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        aspect-ratio: 1 / 1;
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudr30 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudr54 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudr81 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudrcj {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 5 / 6;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhudrcn5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhudrow {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        aspect-ratio: 1 / 1;
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudrhm {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudrju {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhudrmv {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhubzts2ktlo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible
+    }
+    .comp-mxhuc18ss8pb {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhue21f {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhue239 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhue27c {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhue29c {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhue2bh {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        aspect-ratio: 1 / 0.5882456140350878;
+        visibility: visible;
+        grid-row: 5 / 6;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhue2cq {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 36.857435897435906%;
+        height: auto;
+        min-height: --spx(42.796875);
+        visibility: visible;
+        grid-row: 6 / 7;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(32);
+        margin-bottom: --spx(40);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhubzts3ktlo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible
+    }
+    .comp-mxhuc197s8pb {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhue6fu {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(40);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhue6fz5ma5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhue6ms {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhue6va {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        aspect-ratio: 1 / 0.5988095238095239;
+        visibility: visible;
+        grid-row: 5 / 6;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhue6wk {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 48.14755555555554%;
+        height: auto;
+        min-height: --spx(42.796875);
+        visibility: visible;
+        grid-row: 6 / 7;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(32);
+        margin-bottom: --spx(24);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhue6kw {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(24);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhue6r5 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhue6t7 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 85.96491228070175%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: start;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 7.017543859649122%;
+        margin-right: 7.017543859649122%
+    }
+    .comp-mxhubzts4ktlo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        visibility: visible
+    }
+    .comp-mxhuc19ns8pb {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 100%;
+        height: 100%;
+        visibility: visible;
+        @origami-target internal-container-content-wrapper {
+            position: relative;
+            display: grid;
+            grid-template-columns: minmax(0px, 1fr);
+            grid-template-rows: min-content min-content min-content min-content min-content 1fr;
+            padding-top: --spx(0);
+            padding-bottom: --spx(0);
+            padding-left: --spx(0);
+            padding-right: --spx(0)
+        }
+    }
+    .comp-mxhuebfv {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 1 / 2;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhuebhp {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 2 / 3;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(40);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhueblo {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 3 / 4;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhuebno {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        height: auto;
+        min-height: --spx(0);
+        visibility: visible;
+        grid-row: 4 / 5;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(12);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhuebpu {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 87.6923076923077%;
+        aspect-ratio: 1 / 0.5882456140350878;
+        visibility: visible;
+        grid-row: 5 / 6;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(32);
+        margin-bottom: --spx(0);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+    .comp-mxhuebr1 {
+        --spx-ref-width: 390;
+        --spx-resolver-type: scale;
+        width: 40.46769230769231%;
+        height: auto;
+        min-height: --spx(42.796875);
+        visibility: visible;
+        grid-row: 6 / 7;
+        grid-column: 1 / 2;
+        align-self: start;
+        justify-self: center;
+        margin-top: --spx(32);
+        margin-bottom: --spx(40);
+        margin-left: 6.153846153846154%;
+        margin-right: 6.153846153846154%
+    }
+}
