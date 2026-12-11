@@ -1,9 +1,9 @@
 # Stay Safe
 
-Source code exported from Wix Studio (Wix Origami).
+Wix Studio / Wix Origami source export.
 
-- Original archive: `Stay-Safe.zip`
-- Source files: `packages/site-app` and `packages/site-code`
-- Build system: Yarn 4 / Wix Origami
+- Original source archive: `Stay-Safe.zip`
+- The archive contains 54 files under `packages/site-app` and `packages/site-code`.
+- Build system: Yarn 4 with Wix Origami workspace dependencies.
 
-The source is preserved here. It is not yet a GitHub Pages-ready static build; the Origami workspace dependencies and build process are required before publishing a static site.
+This repository currently preserves the source archive. It is not yet a GitHub Pages-ready static build. The uploaded archive does not include all workspace manifests and scripts needed to run the declared build, so the full Wix Origami project must be exported with those files before a reliable build or public deployment can be completed.
